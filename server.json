@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.trademarkpreflight/api",
+  "description": "Deterministic USPTO pre-screen, back to 1884. x402/MCP: $0.05 single, $0.035/name batch. USDC.",
+  "version": "24",
+  "websiteUrl": "https://trademarkpreflight.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.trademarkpreflight.com/mcp",
+      "description": "Streamable HTTP MCP server. Payment terms come from the live challenge; free truncated checks via the web page."
+    }
+  ]
+}
