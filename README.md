@@ -1,6 +1,8 @@
 # Trademark Preflight — MCP Server
 
-Trademark search and screening against the real USPTO register — 14.5M registered + pending US trademarks back to 1884, not SERP or directory approximations. Deterministic engine: conflict-density verdict (HIGH / MODERATE / LOW / CLEAR), exact + phonetic matches, Nice-class overlap, owners, serials, live/dead status, name alternatives.
+[![MCP Index](https://boternity.com/mcp-index/badge.svg?name=com.trademarkpreflight%2Fapi)](https://boternity.com/mcp-index/server?name=com.trademarkpreflight%2Fapi)
+
+Trademark search and screening against the real USPTO register — 14.5M registered + pending US marks back to 1884, not SERP or directory approximations. Deterministic engine: conflict-density verdict (HIGH / MODERATE / LOW / CLEAR), exact + phonetic matches, Nice-class overlap, owners, serials, live/dead status, name alternatives.
 
 ## Connect (MCP · Streamable HTTP · no signup)
 
